@@ -22,7 +22,7 @@
 
 I'm Lucas — a developer from Brazil focused on creating software that solves real problems.
 
-Currently building production software at **89FM**, working with web applications, internal tools, mobile experiences and automation systems.
+Currently building production software at **89 A Rádio Rock** and **AlphaFM**, working with web applications, internal tools, mobile experiences and automation systems.
 
 I enjoy understanding how things work behind the scenes — from interfaces and APIs to architecture, systems and security.
 
