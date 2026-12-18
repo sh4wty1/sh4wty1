@@ -85,3 +85,10 @@ Most of my work, projects and experiments live here:
 |:-:|:-:|
 
 </div>
+
+---
+
+## 📡 Live Pulse
+
+<!-- PULSE:START -->
+<!-- PULSE:END -->
