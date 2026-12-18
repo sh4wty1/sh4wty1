@@ -96,7 +96,7 @@ Most of my work, projects and experiments live here:
 
 <div align="center">
 
-![Public Repos](https://img.shields.io/badge/Public_Repos-27-0d1b2a?style=for-the-badge)
+![Public Repos](https://img.shields.io/badge/Public_Repos-25-0d1b2a?style=for-the-badge)
 &nbsp;
 ![Stars](https://img.shields.io/badge/Stars-24-e3b341?style=for-the-badge)
 &nbsp;
@@ -111,12 +111,12 @@ Most of my work, projects and experiments live here:
 > By bytes of code across public repos
 
 ```text
-TypeScript   ███████████████░░░░░   73.5%
-Python       ████░░░░░░░░░░░░░░░░   19.6%
-Java         █░░░░░░░░░░░░░░░░░░░    2.1%
-JavaScript   █░░░░░░░░░░░░░░░░░░░    1.5%
-HTML         █░░░░░░░░░░░░░░░░░░░    1.4%
-Kotlin       █░░░░░░░░░░░░░░░░░░░    1.4%
+TypeScript   ███████████████·····   73.5%
+Python       ████················   19.6%
+Java         █···················    2.1%
+JavaScript   █···················    1.5%
+HTML         █···················    1.4%
+Kotlin       █···················    1.4%
 ```
 
 ### → Recently Pushed
@@ -125,9 +125,9 @@ Kotlin       █░░░░░░░░░░░░░░░░░░░    1.4
 |:--|:--|:-:|:-:|
 | [readme-pulse](https://github.com/sh4wty1/readme-pulse) | Live section for your GitHub profile README. Bash + curl + jq, runs... | Shell | 2026-12-18 |
 | [fassi-skills](https://github.com/sh4wty1/fassi-skills) | A collection of skills that power my everyday routine | — | 2026-11-18 |
-| [rustcord](https://github.com/sh4wty1/rustcord) | — | — | 2026-11-18 |
-| [concessionaria-app](https://github.com/sh4wty1/concessionaria-app) | — | — | 2026-11-10 |
 | [squint-mcp](https://github.com/sh4wty1/squint-mcp) | MCP server that sees your UI like an user and measures it like DevT... | Python | 2026-10-20 |
+| [squad-code-mcp](https://github.com/sh4wty1/squad-code-mcp) | Run Claude Code sessions as a squad (lead, workers, judge) over a s... | TypeScript | 2026-10-19 |
+| [am-i-drying](https://github.com/sh4wty1/am-i-drying) | Tells Claude to act as a strict code-review expert targeting redund... | Python | 2026-10-17 |
 
 ### → Latest Activity
 
@@ -137,5 +137,5 @@ Kotlin       █░░░░░░░░░░░░░░░░░░░    1.4
 - ⭐ Starred [ReceitaFederal/calculadora-rtc-simples-nacional](https://github.com/ReceitaFederal/calculadora-rtc-simples-nacional) <sub>2026-11-18</sub>
 - ⭐ Starred [ReceitaFederal/calculadora-rtc-gerador-danfse](https://github.com/ReceitaFederal/calculadora-rtc-gerador-danfse) <sub>2026-11-18</sub>
 
-<div align="right"><sub>Auto-updated via GitHub API · 2026-12-18 12:10 UTC</sub></div>
+<div align="right"><sub>Auto-updated via GitHub API · 2026-12-18 12:58 UTC</sub></div>
 <!-- PULSE:END -->
