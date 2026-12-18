@@ -91,4 +91,51 @@ Most of my work, projects and experiments live here:
 ## 📡 Live Pulse
 
 <!-- PULSE:START -->
+
+### → Overview
+
+<div align="center">
+
+![Public Repos](https://img.shields.io/badge/Public_Repos-27-0d1b2a?style=for-the-badge)
+&nbsp;
+![Stars](https://img.shields.io/badge/Stars-24-e3b341?style=for-the-badge)
+&nbsp;
+![Followers](https://img.shields.io/badge/Followers-9-238636?style=for-the-badge)
+&nbsp;
+![Since](https://img.shields.io/badge/Since-2021-6e40c9?style=for-the-badge)
+
+</div>
+
+### → Top Languages
+
+> By bytes of code across public repos
+
+```text
+TypeScript   ███████████████░░░░░   73.5%
+Python       ████░░░░░░░░░░░░░░░░   19.6%
+Java         █░░░░░░░░░░░░░░░░░░░    2.1%
+JavaScript   █░░░░░░░░░░░░░░░░░░░    1.5%
+HTML         █░░░░░░░░░░░░░░░░░░░    1.4%
+Kotlin       █░░░░░░░░░░░░░░░░░░░    1.4%
+```
+
+### → Recently Pushed
+
+| Repo | About | Lang | Pushed |
+|:--|:--|:-:|:-:|
+| [readme-pulse](https://github.com/sh4wty1/readme-pulse) | Live section for your GitHub profile README. Bash + curl + jq, runs... | Shell | 2026-12-18 |
+| [fassi-skills](https://github.com/sh4wty1/fassi-skills) | A collection of skills that power my everyday routine | — | 2026-11-18 |
+| [rustcord](https://github.com/sh4wty1/rustcord) | — | — | 2026-11-18 |
+| [concessionaria-app](https://github.com/sh4wty1/concessionaria-app) | — | — | 2026-11-10 |
+| [squint-mcp](https://github.com/sh4wty1/squint-mcp) | MCP server that sees your UI like an user and measures it like DevT... | Python | 2026-10-20 |
+
+### → Latest Activity
+
+- ⭐ Starred [Anil-matcha/Uncensored-AI-API](https://github.com/Anil-matcha/Uncensored-AI-API) <sub>2026-12-17</sub>
+- ⬆️ Pushed to [sh4wty1/sh4wty1](https://github.com/sh4wty1/sh4wty1) `main` <sub>2026-12-08</sub>
+- ⭐ Starred [ReceitaFederal/calculadora-rtc-regime-regular](https://github.com/ReceitaFederal/calculadora-rtc-regime-regular) <sub>2026-11-18</sub>
+- ⭐ Starred [ReceitaFederal/calculadora-rtc-simples-nacional](https://github.com/ReceitaFederal/calculadora-rtc-simples-nacional) <sub>2026-11-18</sub>
+- ⭐ Starred [ReceitaFederal/calculadora-rtc-gerador-danfse](https://github.com/ReceitaFederal/calculadora-rtc-gerador-danfse) <sub>2026-11-18</sub>
+
+<div align="right"><sub>Auto-updated via GitHub API · 2026-12-18 05:04 UTC</sub></div>
 <!-- PULSE:END -->
