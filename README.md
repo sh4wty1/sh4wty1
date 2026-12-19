@@ -96,7 +96,7 @@ Most of my work, projects and experiments live here:
 
 <div align="center">
 
-![Public Repos](https://img.shields.io/badge/Public_Repos-25-0d1b2a?style=for-the-badge)
+![Public Repos](https://img.shields.io/badge/Public_Repos-27-0d1b2a?style=for-the-badge)
 &nbsp;
 ![Stars](https://img.shields.io/badge/Stars-24-e3b341?style=for-the-badge)
 &nbsp;
@@ -124,18 +124,18 @@ Kotlin       █···················    1.4%
 | Repo | About | Lang | Pushed |
 |:--|:--|:-:|:-:|
 | [readme-pulse](https://github.com/sh4wty1/readme-pulse) | Live section for your GitHub profile README. Bash + curl + jq, runs... | Shell | 2026-12-18 |
+| [squint-mcp](https://github.com/sh4wty1/squint-mcp) | MCP server that sees your UI like an user and measures it like DevT... | Python | 2026-12-18 |
 | [fassi-skills](https://github.com/sh4wty1/fassi-skills) | A collection of skills that power my everyday routine | — | 2026-11-18 |
-| [squint-mcp](https://github.com/sh4wty1/squint-mcp) | MCP server that sees your UI like an user and measures it like DevT... | Python | 2026-10-20 |
 | [squad-code-mcp](https://github.com/sh4wty1/squad-code-mcp) | Run Claude Code sessions as a squad (lead, workers, judge) over a s... | TypeScript | 2026-10-19 |
 | [am-i-drying](https://github.com/sh4wty1/am-i-drying) | Tells Claude to act as a strict code-review expert targeting redund... | Python | 2026-10-17 |
 
 ### → Latest Activity
 
-- ⭐ Starred [Anil-matcha/Uncensored-AI-API](https://github.com/Anil-matcha/Uncensored-AI-API) <sub>2026-12-17</sub>
-- ⬆️ Pushed to [sh4wty1/sh4wty1](https://github.com/sh4wty1/sh4wty1) `main` <sub>2026-12-08</sub>
-- ⭐ Starred [ReceitaFederal/calculadora-rtc-regime-regular](https://github.com/ReceitaFederal/calculadora-rtc-regime-regular) <sub>2026-11-18</sub>
-- ⭐ Starred [ReceitaFederal/calculadora-rtc-simples-nacional](https://github.com/ReceitaFederal/calculadora-rtc-simples-nacional) <sub>2026-11-18</sub>
-- ⭐ Starred [ReceitaFederal/calculadora-rtc-gerador-danfse](https://github.com/ReceitaFederal/calculadora-rtc-gerador-danfse) <sub>2026-11-18</sub>
+- ⬆️ Pushed to [sh4wty1/sh4wty1](https://github.com/sh4wty1/sh4wty1) `main` <sub>2026-12-18</sub>
+- 🔀 Opened PR #500 in [amirlehmam/wmux](https://github.com/amirlehmam/wmux) <sub>2026-12-18</sub>
+- 🔀 Opened PR #499 in [amirlehmam/wmux](https://github.com/amirlehmam/wmux) <sub>2026-12-18</sub>
+- 🍴 Forked [amirlehmam/wmux](https://github.com/amirlehmam/wmux) <sub>2026-12-18</sub>
+- 🔀 Merged PR #43 in [sh4wty1/squint-mcp](https://github.com/sh4wty1/squint-mcp) <sub>2026-12-18</sub>
 
-<div align="right"><sub>Auto-updated via GitHub API · 2026-12-18 12:58 UTC</sub></div>
+<div align="right"><sub>Auto-updated via GitHub API · 2026-12-19 11:37 UTC</sub></div>
 <!-- PULSE:END -->
